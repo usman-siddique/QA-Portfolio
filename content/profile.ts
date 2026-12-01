@@ -10,5 +10,5 @@ export const profile: Profile = {
   linkedin: "https://linkedin.com/in/m-usman-siddique",
   github: "https://github.com/usman-siddique",
   upwork: "https://www.upwork.com/freelancers/~016a6b162c054b5cae",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "/resume.pdf?v=f5dd4c56",
 };
