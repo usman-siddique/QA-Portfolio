@@ -9,7 +9,7 @@ export const experience: Experience[] = [
     companyUrl: "https://satjapan.com",
     title: "SQA Engineer",
     employmentType: "Full-time",
-    startDate: "2024-08",
+    startDate: "2024-12",
     endDate: null,
     domain: [
       "Automotive E-commerce",
@@ -103,8 +103,8 @@ export const experience: Experience[] = [
     companyUrl: "https://www.saasguru.co/",
     title: "SQA Intern",
     employmentType: "Internship",
-    startDate: "2024-05",
-    endDate: "2024-07",
+    startDate: "2024-09",
+    endDate: "2024-11",
     domain: ["SaaS", "Cloud Certification", "E-learning Platform"],
     overview:
       "Contributed to the quality assurance of SaaSGuru, a cloud certification platform that provides expert-led learning content, practice exams, and mock exams for cloud certification preparation.",
